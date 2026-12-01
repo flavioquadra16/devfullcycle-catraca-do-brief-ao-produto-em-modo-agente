@@ -1,3 +1,4 @@
+// Wave 5 integrada em paralelo.
 import assert from "node:assert/strict";
 import { after, before, test } from "node:test";
 import { createApp } from "../src/app.js";
@@ -81,3 +82,4 @@ test("F06 check-in segue a ordem do brief e isola o outro evento", async () => {
   const rejected = await form(`/organizer/events/${id}/checkin`, { code: foreignCode }, orgA);
   assert.match(await rejected.text(), /Ingresso inválido para este evento/);
 });
+

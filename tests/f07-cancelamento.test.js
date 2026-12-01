@@ -1,3 +1,4 @@
+// Wave 5 integrada em paralelo.
 import assert from "node:assert/strict";
 import { after, before, test } from "node:test";
 import { createApp } from "../src/app.js";
@@ -81,3 +82,4 @@ test("F07 cancelar estorna confirmado, cancela pendente e ignora o gateway", asy
   }, cookie);
   assert.equal(edit.status, 409);
 });
+

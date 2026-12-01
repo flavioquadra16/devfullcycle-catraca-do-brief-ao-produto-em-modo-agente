@@ -1,3 +1,4 @@
+// Wave 5 integrada em paralelo.
 import assert from "node:assert/strict";
 import { after, before, test } from "node:test";
 import { createApp } from "../src/app.js";
@@ -79,3 +80,4 @@ test("F08 receita usa o preço de cada compra e zera no estorno", async () => {
   assert.match(cancelled, /stat-revenue">R\$ 0,00/);
   assert.match(cancelled, /stat-refunded">2/);
 });
+

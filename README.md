@@ -51,7 +51,12 @@ catraca-partner-dev-key
 - F07 Cancelamento: [features/F07-cancelamento](features/F07-cancelamento)
 - F08 Painel: [features/F08-painel](features/F08-painel)
 
-PRs da wave paralela (F05, F06, F07 e F08): ainda não publicados. O `gh` não está instalado nesta máquina e o repositório ainda não tem remote. A wave está descrita no PRD; a integração no GitHub fica pendente para o repositório público.
+PRs da wave paralela (F05, F06, F07 e F08), abertos ao mesmo tempo e já mergeados:
+
+- [F05 API de parceiros](https://github.com/flavioquadra16/devfullcycle-catraca-do-brief-ao-produto-em-modo-agente/pull/1)
+- [F06 Check-in](https://github.com/flavioquadra16/devfullcycle-catraca-do-brief-ao-produto-em-modo-agente/pull/2)
+- [F07 Cancelamento](https://github.com/flavioquadra16/devfullcycle-catraca-do-brief-ao-produto-em-modo-agente/pull/3)
+- [F08 Painel](https://github.com/flavioquadra16/devfullcycle-catraca-do-brief-ao-produto-em-modo-agente/pull/4)
 
 ## Decisões
 

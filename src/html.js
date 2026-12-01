@@ -26,7 +26,8 @@ export function page({ title, user, body }) {
   <title>${escapeHtml(title)} · Catraca</title>
   <style>
     :root { color-scheme: light; font-family: "Segoe UI", sans-serif; }
-    body { margin: 0 auto; max-width: 880px; padding: 24px; line-height: 1.45; }
+    body { margin: 0 auto; max-width: 880px; padding: 24px; line-height: 1.45; background: #fff; color: #1a1a1a; }
+    a { color: #0b57d0; }
     header { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 24px; }
     nav { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
     form.inline, nav form { display: inline; }

@@ -1,3 +1,4 @@
+// Wave 5 integrada em paralelo.
 import assert from "node:assert/strict";
 import { after, before, test } from "node:test";
 import { createApp } from "../src/app.js";
@@ -80,3 +81,4 @@ test("F05 a API de parceiros exige chave e vende no evento publicado", async () 
   const listed = await fetch(`${base}/api/partner/events`, { headers: { "x-api-key": KEY } });
   assert.equal((await listed.json()).find((event) => event.id === id).availableSeats, 1);
 });
+

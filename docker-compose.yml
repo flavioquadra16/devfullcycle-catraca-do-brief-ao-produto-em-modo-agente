@@ -1,0 +1,10 @@
+services:
+  catraca:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      DATA_DIR: /data
+      PARTNER_API_KEY: catraca-partner-dev-key
+    restart: "no"
